@@ -2,7 +2,7 @@
 
 A web application built with **Streamlit** that predicts the Air Quality Index (AQI) of any city in real-time using live pollution data from the OpenWeather API and a trained machine learning model.
 
-👉 **[Live Demo]((https://aqi-predictor-bupym9dan9xasj3bjwrrvq.streamlit.app/))**  
+👉 **[Live Demo](https://aqi-predictor-bupym9dan9xasj3bjwrrvq.streamlit.app/)**  
 
 ---
 
