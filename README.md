@@ -2,7 +2,7 @@
 
 A web application built with **Streamlit** that predicts the Air Quality Index (AQI) of any city in real-time using live pollution data from the OpenWeather API and a trained machine learning model.
 
-👉 **[Live Demo]([https://dikshanti-aqi-predictor.streamlit.app](https://aqi-predictor-bupym9dan9xasj3bjwrrvq.streamlit.app/))**  
+👉 **[Live Demo]((https://aqi-predictor-bupym9dan9xasj3bjwrrvq.streamlit.app/))**  
 
 ---
 
@@ -21,16 +21,3 @@ A web application built with **Streamlit** that predicts the Air Quality Index (
 - **scikit-learn** (Machine Learning)
 - **OpenWeather API** (Real-time air quality data)
 - **Pandas / NumPy**
-
----
-
-## 🖼️ Screenshots
-### Major Cities Overview
-![Major Cities](assets/major_cities.png)
-
-### City Details Example
-![City AQI](assets/city_view.png)
-
----
-
-## 📂 Project Structure
